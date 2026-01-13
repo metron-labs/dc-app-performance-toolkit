@@ -3,4 +3,4 @@ pandas==1.1.5
 importlib-metadata==3.1.1
 bzt==1.15.2
 locust==1.4.3
-filelock==3.0.12
+filelock==3.20.3
